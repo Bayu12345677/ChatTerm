@@ -247,7 +247,7 @@ function mtk(){
 	elif { test "$dinput" == "kurang"; } || { test "$dinput" == "-"; }
 	then
 		cat <<< "$((soal1 - soal2))"
-	elif { test "$dinput" == "bagi"; } || { test "$dinput" == "/"; } || { test "$dinput" == ":"; }
+	elif { test "$dinput" == "bagi"; } || { test "$dinput" == "/"; }
 	then
 		cat <<< "$((soal1 / soal2))"
 	elif { test "$dinput" == "kali"; } || { test "$dinput" == "*"; } || { test "$dinput" == "x"; }
@@ -435,7 +435,7 @@ msg5=(
 	[0,0,2]="\"datar\" \"bulat\""
 )
 msg6=(
-	[0,0,1]="\"berapa [0-9]* (-|\*|\/|\+|\%|x|\:) [0-9]*$\" \"mtk : .*$\" \"mtk .*$\""
+	[0,0,1]="\"berapa [0-9]* (-|\*|\/|\+|\%|x|\:) [0-9]*$\" \"mtk .*$\""
 	[0,0,2]="\"$(mtk)\""
 )
 msg7=(
@@ -447,7 +447,7 @@ msg8=(
 	[0,0,2]="\"yoi\" \"haha\" \"hayuk\" \"[Layla] OK\""
 )
 msg9=(
-	[0,0,1]="\"haha*$\" \"awokawok*$\" \"wkwk*\" \"ngik.*$\" \"lawak*$\""
+	[0,0,1]="\"haha*$\" \"awokawok*$\" \"wk(wk|kw)*\" \"ngik.*$\" \"lawak*$\""
 	[0,0,2]="\"wkkwwkwkwk\" \"hahaha\" \"awokawok\""
 )
 msg10=(
